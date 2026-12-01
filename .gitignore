@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+*.log
+*.csv
+reporte.html
+dashboard.html
+out/
+*.class
+.DS_Store
